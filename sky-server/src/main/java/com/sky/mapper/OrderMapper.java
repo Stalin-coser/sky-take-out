@@ -47,4 +47,6 @@ public interface OrderMapper {
 //                       @Param("status") Integer status);
 
     Double sumByMapper(Map map);
+
+    Integer countByMap(Map map);
 }
